@@ -330,6 +330,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0070-climbing-stairs) |
@@ -680,6 +681,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0023-merge-k-sorted-lists) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -874,6 +876,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0206-reverse-linked-list) |
