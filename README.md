@@ -166,6 +166,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1872-stone-game-viii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2029-stone-game-ix) |
@@ -315,6 +316,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2409-count-days-spent-together](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2409-count-days-spent-together) |
@@ -677,6 +679,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [0647-palindromic-substrings](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0647-palindromic-substrings) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/3534-path-existence-queries-in-a-graph-ii) |
