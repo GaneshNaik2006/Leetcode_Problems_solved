@@ -173,6 +173,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2295-replace-elements-in-an-array) |
@@ -780,6 +781,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2104-sum-of-subarray-ranges) |
 ## Topological Sort
 |  |
 | ------- |
@@ -861,6 +863,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [0503-next-greater-element-ii](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2104-sum-of-subarray-ranges) |
 ## Combinatorics
 |  |
 | ------- |
