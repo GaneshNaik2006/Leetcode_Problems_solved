@@ -121,6 +121,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [0215-kth-largest-element-in-an-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0300-longest-increasing-subsequence) |
@@ -262,6 +263,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0424-longest-repeating-character-replacement) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0904-fruit-into-baskets](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0904-fruit-into-baskets) |
@@ -427,6 +429,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -1065,4 +1068,16 @@ A repository of my LeetCode solutions, documenting my DSA journey
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
