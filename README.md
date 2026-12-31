@@ -766,6 +766,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | ------- |
 | [0207-course-schedule](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1791-find-center-of-star-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/3286-find-a-safe-walk-through-a-grid) |
