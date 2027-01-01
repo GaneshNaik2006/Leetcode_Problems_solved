@@ -472,6 +472,7 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0704-binary-search) |
@@ -1106,4 +1107,8 @@ A repository of my LeetCode solutions, documenting my DSA journey
 | [1661-average-time-of-process-per-machine](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/1757-recyclable-and-low-fat-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/GaneshNaik2006/Leetcode_Problems_solved/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
